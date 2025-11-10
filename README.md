@@ -1,6 +1,6 @@
 # 🌏 Geolocation collector
 
-In this project, I was commissioned by FRZ, a local company from São José dos Campos - São Paulo, Brazil, to develop a system to help them gain more precise control over their delivery service. The system replaces their manual process of transcribing physical forms into Google Sheets with an automated solution that sends all information online and formats it directly into their Google Sheet. It also provides more accurate tracking of driver locations and the kilometers they complete, reducing errors and lowering company costs.. 
+In this project, I was commissioned by FRZ, a local company from São José dos Campos - São Paulo, Brazil, to develop a system to help them gain more precise control over their delivery service. The system replaces their manual process of transcribing physical forms into Google Sheets with an automated solution that sends all information online and formats it directly into their Google Sheet. It also provides more accurate tracking of driver locations and the kilometers they complete, reducing errors and lowering company costs.
 
 ---
 
