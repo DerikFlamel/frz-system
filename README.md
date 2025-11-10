@@ -21,6 +21,7 @@ The system works as a lightweight web application where users have to answer two
 FRZ-System/
 │── Pictures/ # Project view
 │── README.md # Project documentation
+│── LICENSE # Project documentation
 │── header.css # CSS stylesheet
 │── index.html # Main HTML file
 │── main.js # JavaScript file with the main functions
